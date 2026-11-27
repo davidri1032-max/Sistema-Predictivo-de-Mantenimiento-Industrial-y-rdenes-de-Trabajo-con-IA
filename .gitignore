@@ -1,0 +1,17 @@
+# Entorno virtual y Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Secretos y credenciales sensibles
+.streamlit/secrets.toml
+.env
+
+# Distribución y caché de sistema
+*.log
+.DS_Store
+Thumbs.db
